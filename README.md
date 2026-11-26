@@ -359,11 +359,3 @@ Contributions, suggestions, and improvements are welcome.
 ## 📜 License
 
 The project license has not yet been specified. A suitable open-source license can be added after deciding how the project should be used and distributed.
-
----
-
-<p align="center">
-
-**CivicConnect — Building Better Communities Through Intelligent Technology.**
-
-</p>
